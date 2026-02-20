@@ -6,8 +6,7 @@ To understand what makes a password strong and evaluate its security using onlin
 ---
 
 ##c🛠 Tools Used
-- https://www.security.org/how-secure-is-my-password/
-- https://www.passwordmeter.com/
+- https://passwordmeter.com/
 
 These tools evaluate password strength based on:
 - Length
